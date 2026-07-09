@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+dist/
+browser_profile/
+.claude/
+.env
+*.log
